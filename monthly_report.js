@@ -278,7 +278,7 @@ function createAnalyticsSummarySheet(wb, sheetName, bookings, productSales = [])
         ["Standalone Product Revenue", summary.standaloneProductRevenue, "Non-cancelled standalone product sales"],
         ["Membership Revenue", summary.membershipRevenue, "Final membership amount allocated to service dates in this month"],
         ["Retained Cancelled Revenue", summary.retainedCancelledRevenue, "Cancelled booking payments retained as revenue; wallet refunds excluded"],
-        ["Online Payment", summary.payments.razorpay, "Recognized Online/Razorpay payments, including product sales"],
+        ["Online Payment", summary.payments.razorpay, "Recognized online payments, including product sales"],
         ["Cash Payment", summary.payments.cash, "Recognized cash payments, including product sales"],
         ["UPI Payment", summary.payments.upi, "Recognized UPI payments, including product sales"],
         ["Card Payment", summary.payments.card, "Recognized card payments, including product sales"],
